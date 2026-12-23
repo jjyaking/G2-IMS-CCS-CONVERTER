@@ -1,0 +1,57 @@
+$$ Version: 01.00
+$$ Acquired Name: 20261208_LEU_NEG_100-2000_IMS 2
+$$ Acquired Date: 09-Dec-2026
+$$ Acquired Time: 19:36:43
+$$ Job Code: 
+$$ Task Code: 
+$$ User Name: 
+$$ Instrument: SYNAPT-G2#NotSet
+$$ Conditions: 
+$$ Laboratory Name: 
+$$ Sample Description: esi, trap ,2 ml/min, he 160 ml/min, ims 60ml/min. ims wave 1300/40
+$$ Solvent Delay: 0.0000
+$$ Submitter: 
+$$ SampleID: 
+$$ Bottle Number: 
+$$ Plate Desc: 
+$$ Cal MS1 Static: 0.000000000000000e0,1.000000000000000e0,T0
+$$ Cal MS2 Static: 0.000000000000000e0,1.000000000000000e0,T0
+$$ Associated Datafile: 
+$$ Cal MS1 Static Params: 0,0,0.00,0.00,0.0,0.0,0.0,,
+$$ Cal MS1 Dynamic Params: 50,1900,0.0000,0.00,0.0,0.0,0.0,ESI_NaFormate_Neg,Metabolite ID-2026-12-06-12-05-1d +
+$$ Cal MS1 Fast Params: 0,0,0.0000,0.00,0.0,0.0,0.0,,
+$$ Cal MS2 Static Params: 0,0,0.00,0.00,0.0,0.0,0.0,,
+$$ Cal MS2 Dynamic Params: 0,0,0.0000,0.00,0.0,0.0,0.0,,
+$$ Cal MS2 Fast Params: 0,0,0.0000,0.00,0.0,0.0,0.0,,
+$$ Cal Time: 12:22
+$$ Cal Date: 12/06/26
+$$ Analog Channel 1 Offset: 0.000
+$$ Analog Channel 2 Offset: 0.000
+$$ Analog Channel 3 Offset: 0.000
+$$ Analog Channel 4 Offset: 0.000
+$$ Mux Stream: 0
+$$ Cal Temperature: 0.0000000
+$$ Inlet Method: 
+$$ Inlet Prerun Method: 
+$$ Inlet Postrun Method: 
+$$ Inlet Switch Method: 
+$$ HPLC Method: 
+$$ MS Method: 
+$$ Tune Method: 
+$$ FractionLynx Method: 
+$$ Spare1: 
+$$ Spare2: 
+$$ Spare3: 
+$$ Spare4: 
+$$ Spare5: 
+$$ Reinjections: 0
+$$ PIC MRM Function:  
+$$ PIC Scan Function: 0,0
+$$ ScanWave Func List: 
+$$ Calibration File: 
+$$ Cal Function 1: 4.255755230986862e-3,9.987758262887633e-1,1.415057138056562e-5,-6.377809637805257e-7,1.327446836419510e-8,-1.027003721302045e-10,T1
+$$ Cal Function 2: 4.255755230986862e-3,9.987758262887633e-1,1.415057138056562e-5,-6.377809637805257e-7,1.327446836419510e-8,-1.027003721302045e-10,T1
+$$ Cal StdDev Function 1: 0.000000000000000e0
+$$ Cal StdDev Function 2: 0.000000000000000e0
+$$ Cal CoVar 1: 9.492931001686667e-9,-2.335322381058167e-9,5.772422108365020e-10,2.158213803774228e-10,-5.360041433725756e-11,5.001781669125745e-12,-9.411008656542997e-12,2.347789364359169e-12,-2.201441550440291e-13,9.736172334288790e-15,1.946956304857673e-13,-4.877100846616640e-14,4.593736803526294e-15,-2.041078071440028e-16,4.298397572248524e-18,-1.537292353204380e-15,3.865115189309563e-16,-3.655557377366748e-17,1.631257681503810e-18,-3.450239183764853e-20,2.781095416927637e-22
+$$ Cal CoVar 2: 9.492931001686667e-9,-2.335322381058167e-9,5.772422108365020e-10,2.158213803774228e-10,-5.360041433725756e-11,5.001781669125745e-12,-9.411008656542997e-12,2.347789364359169e-12,-2.201441550440291e-13,9.736172334288790e-15,1.946956304857673e-13,-4.877100846616640e-14,4.593736803526294e-15,-2.041078071440028e-16,4.298397572248524e-18,-1.537292353204380e-15,3.865115189309563e-16,-3.655557377366748e-17,1.631257681503810e-18,-3.450239183764853e-20,2.781095416927637e-22

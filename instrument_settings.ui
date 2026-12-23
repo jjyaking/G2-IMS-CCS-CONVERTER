@@ -1,0 +1,367 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ui version="4.0">
+ <class>InstrumentDialog</class>
+ <widget class="QDialog" name="InstrumentDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>640</width>
+    <height>510</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Instrument settings</string>
+  </property>
+  <layout class="QFormLayout" name="layout_1">
+   <property name="leftMargin">
+    <number>11</number>
+   </property>
+   <property name="topMargin">
+    <number>11</number>
+   </property>
+   <property name="rightMargin">
+    <number>11</number>
+   </property>
+   <property name="bottomMargin">
+    <number>11</number>
+   </property>
+   <property name="spacing">
+    <number>6</number>
+   </property>
+   <item row="0" column="0" colspan="2">
+    <widget class="QLabel" name="widget_2">
+     <property name="text">
+      <string>Initial values are illustrative defaults. Use your acquisition settings.</string>
+     </property>
+     <property name="wordWrap">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="0">
+    <widget class="QLabel" name="widget_3">
+     <property name="text">
+      <string>IMS wave height (V)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="1" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_w_height_input">
+     <property name="toolTip">
+      <string>Enter the applied IMS Wave Height from the acquisition in volts. VF = Voltage factor. Reduced Blend and Full Blend use the instrument setting. The three Blend options with parentheses use VF = 1.</string>
+     </property>
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>35.0</double>
+     </property>
+    </widget>
+   </item>
+   <item row="2" column="0">
+    <widget class="QLabel" name="voltage_factor_label">
+     <property name="text"><string>Voltage factor (Reduced / Full)</string></property>
+    </widget>
+   </item>
+   <item row="2" column="1">
+    <layout class="QHBoxLayout" name="voltage_layout" stretch="1,0,0">
+     <item>
+      <widget class="QSlider" name="voltage_factor_slider">
+       <property name="toolTip">
+        <string>Drag to adjust the Blend factor for this session. Use the arrow keys for steps of 0.001. Default 0.414.</string>
+       </property>
+       <property name="minimum"><number>1</number></property>
+       <property name="maximum"><number>1000</number></property>
+       <property name="singleStep"><number>1</number></property>
+       <property name="pageStep"><number>10</number></property>
+       <property name="value"><number>414</number></property>
+       <property name="tracking"><bool>true</bool></property>
+       <property name="orientation"><enum>Qt::Orientation::Horizontal</enum></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="factor_value_label">
+       <property name="text"><string>0.414</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="amplitude_label">
+       <property name="toolTip"><string>Estimated on-axis potential amplitude for the Blend model.</string></property>
+       <property name="minimumSize"><size><width>110</width><height>0</height></size></property>
+       <property name="text"><string>V₀</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="3" column="0">
+    <widget class="QLabel" name="widget_4">
+     <property name="text">
+      <string>Wave velocity (m/s)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="3" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_w_v_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>900.0</double>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="0">
+    <widget class="QLabel" name="widget_5">
+     <property name="text">
+      <string>Gas pressure (Pa)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="4" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_P_ims_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>194.0</double>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="0">
+    <widget class="QLabel" name="widget_6">
+     <property name="text">
+      <string>Temperature (K)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="5" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_T_ims_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>300.0</double>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="0">
+    <widget class="QLabel" name="widget_7">
+     <property name="text">
+      <string>Wave wavelength (m)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="6" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_lam_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>0.012</double>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="0">
+    <widget class="QLabel" name="widget_8">
+     <property name="text">
+      <string>IMS length (m)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="7" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_L_ims_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>0.254</double>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="0">
+    <widget class="QLabel" name="widget_9">
+     <property name="text">
+      <string>Gas mass (Da)</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="8" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_m_n2_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>1e-06</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>28.0134</double>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="0">
+    <widget class="QLabel" name="widget_10">
+     <property name="text">
+      <string>EDC coefficient</string>
+     </property>
+     <property name="wordWrap">
+      <bool>false</bool>
+     </property>
+    </widget>
+   </item>
+   <item row="9" column="1">
+    <widget class="QDoubleSpinBox" name="instrument_C_EDC_input">
+     <property name="keyboardTracking">
+      <bool>false</bool>
+     </property>
+     <property name="decimals">
+      <number>6</number>
+     </property>
+     <property name="minimum">
+      <double>0.0</double>
+     </property>
+     <property name="maximum">
+      <double>10000000.0</double>
+     </property>
+     <property name="singleStep">
+      <double>1.0</double>
+     </property>
+     <property name="value">
+      <double>1.58</double>
+     </property>
+    </widget>
+   </item>
+   <item row="10" column="0" colspan="2">
+    <layout class="QHBoxLayout" name="settings_file_buttons">
+     <item>
+      <widget class="QPushButton" name="load_settings_button">
+       <property name="text"><string>Load settings…</string></property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="save_settings_button">
+       <property name="text"><string>Save settings…</string></property>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="11" column="0" colspan="2">
+    <widget class="QLabel" name="settings_status">
+     <property name="text"><string>Save the displayed values to reuse them later. Click OK to apply changes.</string></property>
+     <property name="wordWrap"><bool>true</bool></property>
+    </widget>
+   </item>
+   <item row="12" column="0" colspan="2">
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources />
+ <connections />
+</ui>
