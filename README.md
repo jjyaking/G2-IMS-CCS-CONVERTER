@@ -1,8 +1,8 @@
-# 1217b merged release
+# 1217 merged release
 
-See [使用说明](使用说明.md) for the Chinese guide to file comparison, calibration and batch export.
+See [使用说明](使用说明.md) for the Chinese guide to file comparison, calibration and batch export. Input from DSJ. 
 
-# ims-ccs-converter
+# G2-IMS-CCS-CONVERTER
 Extract ion mobility and mass spectra from Waters RAW and mzML files (Synapt-G2), and calibrate drift time to CCS using power-law, blend-theory, and linear methods.
 
 Author: **jjyaking**
